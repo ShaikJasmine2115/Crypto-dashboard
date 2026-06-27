@@ -1,0 +1,280 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0f0f23;
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #ffffff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.grid a,
+.grid a:visited {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.coin-card {
+  background-color: #1a1a3d;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.coin-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.coin-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #2a2a40;
+}
+
+.coin-image {
+  width: 40px;
+  height: 40px;
+}
+
+.coin-header h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.25rem;
+}
+
+.symbol {
+  font-size: 0.85rem;
+  color: #8888aa;
+  letter-spacing: 0.05em;
+}
+
+.coin-card > p {
+  text-align: left;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.coin-card > p:last-child {
+  margin-bottom: 0;
+}
+
+.Positive {
+  color: #4ade80;
+  font-weight: 600;
+}
+
+.Positive::before {
+  content: '▲ ';
+  font-size: 0.75rem;
+}
+
+.Negative {
+  color: #f87171;
+  font-weight: 600;
+}
+
+.Negative::before {
+  content: '▼ ';
+  font-size: 0.75rem;
+}
+
+.error {
+  color: #ff6b6b;
+  text-align: center;
+  margin: 1rem 0;
+  padding: 0.75rem;
+  background-color: rgba(255, 107, 107, 0.1);
+  border-radius: 8px;
+}
+
+body > #root > div > p.loading {
+  text-align: center;
+  color: #cccccc;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.filter{
+  flex: 1;
+}
+
+.filter input {
+  width: 50%;
+}
+
+.limit select, .filter input, .sort select {
+  padding: 0.5rem 0.75rem;  
+  border-radius: 6px;
+  background-color: #1a1a3d;
+  color: #ffffff;
+  border: 1px solid #2a2a40;
+}
+
+.about {
+  max-width: 400px;
+  margin: 4rem auto;
+  text-align: center;
+  padding: 2rem;
+  border: 1px solid #2a2a40;
+  border-radius: 8px;
+  background-color: #1a1a3d;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.about h2 {
+  margin-bottom: 1rem;
+}
+
+.about p {
+  margin-bottom: 0.5rem;
+  text-align: left;
+  color: #cccccc;
+  font-size: 0.95rem;
+}
+
+.header-links {
+  display: flex;
+  gap: 2rem;
+  justify-content: end;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.header-links a {
+  color: #99aae7;
+  text-decoration: none;
+}
+
+.not-found {
+  max-width: 400px;
+  margin: 4rem auto;
+  text-align: center;
+  padding: 2rem;
+}
+
+.not-found h1 {
+  margin-bottom: 1rem;
+  color: #f87171;
+}
+
+.not-found p {
+  margin-bottom: 1rem;
+  color: #cccccc;
+}
+
+.not-found a {
+  color: #99aae7;
+  text-decoration: none;
+}
+
+.not-found a:hover {
+  text-decoration:underline;
+}
+
+.coin-details-container {
+  max-width: 700px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background-color: #1a1a3d;
+  border: 1px solid #2a2a40;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: #99aae7;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.coin-details-title {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.coin-details-image {
+  width: 80px;
+  height: 80px;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.coin-details-container > p {
+  color: #cccccc;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.coin-details-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem 1.5rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid #2a2a40;
+  border-bottom: 1px solid #2a2a40;
+  margin-bottom: 1.5rem;
+}
+
+.coin-details-info h3,
+.coin-details-info h4 {
+  font-weight: 500;
+  color: #e0e0e0;
+}
+
+.coin-details-info h3 {
+  color: #ffffff;
+}
+
+.coin-details-links {
+  display: flex;
+  border-top: 1px solid #2a2a40;
+  padding-top: 1.5rem;
+  gap: 1rem;
+}
+
+.coin-details-links a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #2a2a50;
+  color: #99aae7;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.coin-details-links a:hover {
+  background-color: #33335f;
+}
